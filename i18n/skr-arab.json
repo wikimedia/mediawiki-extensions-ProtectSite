@@ -1,0 +1,43 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"protectsite": "سائٹ دی حفاظت کرو",
+	"protectsite-desc": "سائٹ منتظم کوں عارضی طور تے مختلف سائٹ تبدیلیاں روکݨ ݙیندا ہے",
+	"protectsite-text-protect": "<!-- ورتݨ کیتے ہدایتاں/تبصرے/پالیسی -->",
+	"protectsite-text-unprotect": "<!-- محفوظ ہووݨ تے ہدایتاں/تبصرے -->",
+	"protectsite-title": "سائٹ تحفظ ترتیباں",
+	"protectsite-allowall": "سارے ورتن آلے",
+	"protectsite-allowusersysop": "رجسٹرڈ ورتن آلے تے منتظم",
+	"protectsite-allowsysop": "صرف منتظم",
+	"protectsite-createaccount": "نویں کھاتے بݨاوݨ دی اجازت ݙیوو",
+	"protectsite-createpage": "صفحے بݨاوݨ دی اجازت ݙیوو",
+	"protectsite-edit": "صفحیاں وچ ترمیم دی اجازت ݙیوو",
+	"protectsite-move": "صفحے منتقل کرݨ دی اجازت ݙیوو",
+	"protectsite-upload": "فائل اپ لوڈ دی اجازت ݙیوو",
+	"protectsite-timeout": "وقفہ:",
+	"protectsite-timeout-error": "'''غلط وقفہ۔'''",
+	"protectsite-maxtimeout": "ودھ توں ودھ: $1",
+	"protectsite-comment": "تبصرہ:",
+	"protectsite-ucomment": "تحفظ ہٹاوݨ دا تبصرہ:",
+	"protectsite-until": "محفوظ تئیں:",
+	"protectsite-protect": "تحفظ کرو",
+	"protectsite-unprotect": "تحفظ ہٹاوو",
+	"protectsite-createaccount-0": "سارے ورتن آلے",
+	"protectsite-createaccount-1": "رجسٹرڈ ورتن آلے تے منتظم",
+	"protectsite-createaccount-2": "صرف منتظم",
+	"protectsite-createpage-0": "سارے ورتن آلے",
+	"protectsite-createpage-1": "رجسٹرڈ ورتن آلے تے منتظم",
+	"protectsite-createpage-2": "صرف منتظم",
+	"protectsite-edit-0": "سارے ورتن آلے",
+	"protectsite-edit-1": "رجسٹرڈ ورتن آلے تے منتظم",
+	"protectsite-edit-2": "صرف منتظم",
+	"protectsite-move-0": "رجسٹرڈ ورتن آلے تے منتظم",
+	"protectsite-move-1": "صرف منتظم",
+	"protectsite-upload-0": "رجسٹرڈ ورتن آلے تے منتظم",
+	"protectsite-upload-1": "صرف منتظم",
+	"action-protectsite": "کجھ گروپاں کیتے محدود ویلے کیتے کارروائیاں محدود کرو",
+	"right-protectsite": "کجھ گروہاں کیتے محدود ویلے کیتے عمل محدود کرو"
+}
